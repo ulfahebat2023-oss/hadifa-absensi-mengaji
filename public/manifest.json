@@ -1,0 +1,12 @@
+
+{
+  "id": "/",
+  "name": "HADIFA Absensi dan Penilaian Mengaji",
+  "short_name": "HADIFA",
+  "description": "Aplikasi absensi siswa dan penilaian mengaji.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8faf9",
+  "theme_color": "#123f35",
+  "lang": "id"
+}
